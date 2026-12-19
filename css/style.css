@@ -1,0 +1,250 @@
+:root {
+  --creme: #eee4da;
+  --papel: #f3ebe2;
+  --terracota: #b85a3c;
+  --terracota-escuro: #9c4a30;
+  --salvia: #7d8f74;
+  --mostarda: #c99a3b;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--terracota);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Faixa de azulejos (tirada do convite) */
+.azulejos {
+  height: 90px;
+  background: url("../img/azulejos.jpg") repeat-x center / auto 100%;
+}
+
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .3rem 1.4rem;
+  padding: .7rem 1rem;
+  background: rgba(238, 228, 218, .94);
+  border-bottom: 1px solid rgba(184, 90, 60, .25);
+}
+.menu a {
+  font-family: "Cinzel", serif;
+  font-size: .72rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--terracota);
+  text-decoration: none;
+}
+.menu a:hover { color: var(--terracota-escuro); text-decoration: underline; }
+
+.moldura {
+  max-width: 760px;
+  margin: 2.5rem auto;
+  padding: 3rem 2rem;
+  background: var(--papel);
+  border: 1.5px solid var(--terracota);
+}
+
+section { padding: 1.5rem 0; scroll-margin-top: 4rem; }
+
+h1, h2, h3 { font-weight: 400; margin: 0 0 1rem; }
+
+.nomes {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(3.2rem, 11vw, 5.6rem);
+  line-height: 1.1;
+  margin-bottom: 1.2rem;
+}
+.nomes .e { font-size: .7em; margin: 0 .1em; }
+.nomes.pequeno { font-size: 2.8rem; margin: 0; }
+
+h2 {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(2.4rem, 8vw, 3.2rem);
+}
+h3 {
+  font-family: "Cinzel", serif;
+  font-size: 1.1rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-right: 1.5rem;
+}
+
+.caps {
+  font-family: "Cinzel", serif;
+  font-size: .95rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  margin: .4rem 0;
+}
+
+.data {
+  font-family: "Cinzel", serif;
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  letter-spacing: .14em;
+  margin: .6rem 0;
+}
+.data.pequeno { font-size: 1.6rem; }
+
+.local {
+  font-family: "Cinzel", serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin: .6rem 0;
+}
+.endereco { opacity: .9; }
+.texto { max-width: 34rem; margin: .5rem auto; }
+
+.casal { width: 150px; margin: 1.8rem auto 1rem; display: block; }
+
+.traco {
+  width: 90px;
+  border: 0;
+  border-top: 1.5px solid var(--terracota);
+  margin: 1.5rem auto;
+}
+
+/* Contagem regressiva */
+.contagem {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.contagem div {
+  min-width: 78px;
+  padding: .6rem .3rem;
+  border: 1px solid rgba(184, 90, 60, .45);
+}
+.contagem span {
+  display: block;
+  font-family: "Cinzel", serif;
+  font-size: 1.8rem;
+}
+.contagem small {
+  font-family: "Cinzel", serif;
+  font-size: .62rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+/* Botões */
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .8rem;
+  margin-top: 1.2rem;
+}
+.botao {
+  display: inline-block;
+  padding: .65rem 1.4rem;
+  font-family: "Cinzel", serif;
+  font-size: .78rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--terracota);
+  background: transparent;
+  border: 1.5px solid var(--terracota);
+  text-decoration: none;
+  cursor: pointer;
+}
+.botao:hover, .botao.cheio { background: var(--terracota); color: var(--papel); }
+.botao.cheio:hover { background: var(--terracota-escuro); }
+.botao[disabled] { opacity: .45; cursor: default; background: transparent; color: var(--terracota); }
+
+.selo {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .15rem .8rem;
+  font-family: "Cinzel", serif;
+  font-size: .65rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--mostarda);
+  border: 1px dashed var(--mostarda);
+}
+
+/* Presentes */
+.presentes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+.presente {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.2rem 1rem;
+  border: 1px solid rgba(184, 90, 60, .45);
+  background: var(--creme);
+}
+.presente h3 { font-size: .85rem; margin: 0 0 .5rem; }
+.presente p { font-size: 1rem; margin: 0 0 .8rem; font-style: italic; }
+.presente .valor { font-family: "Cinzel", serif; font-size: 1.2rem; font-style: normal; letter-spacing: .08em; }
+
+/* Janela de pagamento */
+dialog {
+  width: min(92vw, 420px);
+  padding: 2rem 1.5rem;
+  background: var(--papel);
+  color: var(--terracota);
+  border: 1.5px solid var(--terracota);
+  text-align: center;
+}
+dialog::backdrop { background: rgba(80, 40, 25, .45); }
+.fechar {
+  position: absolute;
+  top: .4rem;
+  right: .7rem;
+  font-size: 1.8rem;
+  background: none;
+  border: 0;
+  color: var(--terracota);
+  cursor: pointer;
+}
+.qr { width: 220px; height: 220px; margin: 1rem auto .5rem; display: block; image-rendering: pixelated; }
+.copia {
+  width: 100%;
+  font-family: monospace;
+  font-size: .7rem;
+  padding: .5rem;
+  border: 1px solid rgba(184, 90, 60, .45);
+  background: var(--creme);
+  color: var(--terracota-escuro);
+  resize: none;
+}
+.aviso {
+  font-size: .95rem;
+  font-style: italic;
+  padding: .8rem;
+  border: 1px dashed var(--mostarda);
+  color: var(--terracota-escuro);
+}
+
+footer { padding-top: 2rem; }
+
+@media (max-width: 540px) {
+  body { font-size: 18px; }
+  .moldura { margin: 1.2rem .7rem; padding: 2rem 1rem; }
+  .azulejos { height: 60px; }
+  .contagem { gap: .4rem; }
+  .contagem div { min-width: 64px; }
+  .contagem span { font-size: 1.4rem; }
+  .menu { gap: .2rem .9rem; }
+}
