@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafaela &amp; Gustavo · 15.05.2027</title>
+  <meta name="description" content="Casamento de Rafaela & Gustavo, 15 de maio de 2027, São Paulo.">
+  <meta property="og:title" content="Rafaela & Gustavo · 15.05.2027">
+  <meta property="og:description" content="Convidamos você para o nosso casamento.">
+  <meta property="og:image" content="img/casal.png">
+  <link rel="icon" href="img/casal.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="azulejos" aria-hidden="true"></div>
+
+  <nav class="menu">
+    <a href="#inicio">Início</a>
+    <a href="#cerimonia">Cerimônia</a>
+    <a href="#recepcao">Recepção</a>
+    <a href="#traje">Traje</a>
+    <a href="#presenca">Presença</a>
+    <a href="#presentes">Presentes</a>
+  </nav>
+
+  <main class="moldura">
+
+    <!-- CAPA -->
+    <section id="inicio" class="capa">
+      <h1 class="nomes">Rafaela <span class="e">&amp;</span> Gustavo</h1>
+      <p class="caps">convidam para o seu casamento</p>
+      <p class="data">15.05.2027</p>
+      <p class="caps">às 14h30</p>
+      <img class="casal" src="img/casal.png" alt="Ilustração de Rafaela e Gustavo se beijando">
+
+      <div class="contagem" id="contagem" aria-live="polite">
+        <div><span id="dias">--</span><small>dias</small></div>
+        <div><span id="horas">--</span><small>horas</small></div>
+        <div><span id="minutos">--</span><small>minutos</small></div>
+        <div><span id="segundos">--</span><small>segundos</small></div>
+      </div>
+    </section>
+
+    <hr class="traco">
+
+    <!-- CERIMÔNIA -->
+    <section id="cerimonia">
+      <h2>Cerimônia</h2>
+      <p class="local">Paróquia<br>Nossa Senhora Mãe da Igreja</p>
+      <p class="caps endereco">Alameda Franca, 889<br>Jardim Paulista · São Paulo</p>
+      <p class="caps">15 de maio de 2027 · 14h30</p>
+      <div class="botoes">
+        <a class="botao" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Par%C3%B3quia+Nossa+Senhora+M%C3%A3e+da+Igreja%2C+Alameda+Franca%2C+889%2C+S%C3%A3o+Paulo">Google Maps</a>
+        <a class="botao" target="_blank" rel="noopener" href="https://waze.com/ul?q=Alameda%20Franca%2C%20889%2C%20S%C3%A3o%20Paulo&navigate=yes">Waze</a>
+      </div>
+    </section>
+
+    <hr class="traco">
+
+    <!-- RECEPÇÃO -->
+    <section id="recepcao">
+      <h2>Recepção</h2>
+      <p class="caps">Após a cerimônia, os noivos receberão os convidados na</p>
+      <p class="local">Casa de Francisca</p>
+      <p class="caps endereco">Rua Quintino Bocaiúva, 22<br>Sé · São Paulo/SP</p>
+      <div class="botoes">
+        <a class="botao" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Casa+de+Francisca%2C+Rua+Quintino+Bocai%C3%BAva%2C+22%2C+S%C3%A3o+Paulo">Google Maps</a>
+        <a class="botao" target="_blank" rel="noopener" href="https://waze.com/ul?q=Rua%20Quintino%20Bocai%C3%BAva%2C%2022%2C%20S%C3%A3o%20Paulo&navigate=yes">Waze</a>
+      </div>
+    </section>
+
+    <hr class="traco">
+
+    <!-- TRAJE -->
+    <section id="traje">
+      <h2>Traje</h2>
+      <p class="local" id="traje-texto"></p>
+      <p class="texto" id="traje-detalhe"></p>
+      <p class="selo" id="traje-selo">a confirmar</p>
+    </section>
+
+    <hr class="traco">
+
+    <!-- CONFIRMAÇÃO DE PRESENÇA -->
+    <section id="presenca">
+      <h2>Confirme sua presença</h2>
+      <p class="texto">Pedimos que confirme até <strong id="rsvp-prazo"></strong>.</p>
+      <div class="botoes" id="rsvp-botoes"></div>
+      <p class="selo" id="rsvp-selo">a confirmar</p>
+    </section>
+
+    <hr class="traco">
+
+    <!-- PRESENTES -->
+    <section id="presentes">
+      <h2>Lista de presentes</h2>
+      <p class="texto">Sua presença é o nosso maior presente. Se quiser nos mimar, escolha um dos itens abaixo e pague por Pix ou cartão.</p>
+      <div class="presentes" id="lista-presentes"></div>
+    </section>
+
+    <footer>
+      <p class="nomes pequeno">R <span class="e">&amp;</span> G</p>
+      <p class="caps">15.05.2027 · São Paulo</p>
+    </footer>
+  </main>
+
+  <div class="azulejos" aria-hidden="true"></div>
+
+  <!-- Janela de pagamento -->
+  <dialog id="janela">
+    <button class="fechar" id="fechar" aria-label="Fechar">&times;</button>
+    <h3 id="janela-nome"></h3>
+    <p class="data pequeno" id="janela-valor"></p>
+    <div id="janela-pix"></div>
+    <div class="botoes" id="janela-cartao"></div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
