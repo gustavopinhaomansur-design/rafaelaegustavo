@@ -13,18 +13,12 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--creme);
+  background: var(--creme) url("../img/azulejos.jpg") repeat center top / 120px;
   color: var(--terracota);
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 20px;
   line-height: 1.5;
   text-align: center;
-}
-
-/* Faixa de azulejos (tirada do convite) */
-.azulejos {
-  height: 90px;
-  background: url("../img/azulejos.jpg") repeat-x center / auto 100%;
 }
 
 .menu {
@@ -36,7 +30,7 @@ body {
   justify-content: center;
   gap: .3rem 1.4rem;
   padding: .7rem 1rem;
-  background: rgba(238, 228, 218, .94);
+  background: rgba(238, 228, 218, .9);
   border-bottom: 1px solid rgba(184, 90, 60, .25);
 }
 .menu a {
@@ -53,7 +47,9 @@ body {
   max-width: 760px;
   margin: 2.5rem auto;
   padding: 3rem 2rem;
-  background: var(--papel);
+  /* papel levemente transparente, para os azulejos aparecerem por trás */
+  background: rgba(243, 235, 226, .85);
+  box-shadow: 0 0 0 10px rgba(243, 235, 226, .35);
   border: 1.5px solid var(--terracota);
 }
 
@@ -239,10 +235,39 @@ dialog::backdrop { background: rgba(80, 40, 25, .45); }
 
 footer { padding-top: 2rem; }
 
+/* Logística */
+.passos {
+  list-style: none;
+  max-width: 34rem;
+  margin: 1.2rem auto 0;
+  padding: 0;
+  text-align: left;
+}
+.passos li {
+  position: relative;
+  padding: .2rem 0 1rem 2.4rem;
+}
+.passos li::before {
+  content: "";
+  position: absolute;
+  left: .6rem;
+  top: .75rem;
+  width: .55rem;
+  height: .55rem;
+  background: var(--terracota);
+  transform: rotate(45deg);
+}
+.passos strong {
+  font-family: "Cinzel", serif;
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
 @media (max-width: 540px) {
   body { font-size: 18px; }
-  .moldura { margin: 1.2rem .7rem; padding: 2rem 1rem; }
-  .azulejos { height: 60px; }
+  .moldura { margin: 1.5rem 1.1rem; padding: 2rem 1rem; }
   .contagem { gap: .4rem; }
   .contagem div { min-width: 64px; }
   .contagem span { font-size: 1.4rem; }

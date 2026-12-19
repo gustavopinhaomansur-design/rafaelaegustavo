@@ -19,9 +19,9 @@ const CONFIG = {
   // Quando decidir, troque o texto e mude "aConfirmar" para false.
   // ------------------------------------------------------------------
   traje: {
-    texto: "Esporte fino",
-    detalhe: "Sugestão: tons leves combinam com a tarde de maio. Evite branco, que é da noiva.",
-    aConfirmar: true,
+    texto: "Social",
+    detalhe: "Gravata opcional.",
+    aConfirmar: false,
   },
   rsvp: {
     prazo: "15 de abril de 2027",
