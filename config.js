@@ -19,8 +19,8 @@ const CONFIG = {
   // Quando decidir, troque o texto e mude "aConfirmar" para false.
   // ------------------------------------------------------------------
   traje: {
-    texto: "Social",
-    detalhe: "Gravata opcional.",
+    texto: "Social completo",
+    detalhe: "",
     aConfirmar: false,
   },
   rsvp: {
