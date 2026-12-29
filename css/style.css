@@ -47,8 +47,7 @@ body {
   max-width: 760px;
   margin: 2.5rem auto;
   padding: 3rem 2rem;
-  /* papel levemente transparente, para os azulejos aparecerem por trás */
-  background: rgba(243, 235, 226, .85);
+  background: var(--papel);
   box-shadow: 0 0 0 10px rgba(243, 235, 226, .35);
   border: 1.5px solid var(--terracota);
 }
@@ -105,7 +104,9 @@ h3 {
 .endereco { opacity: .9; }
 .texto { max-width: 34rem; margin: .5rem auto; }
 
-.casal { width: 150px; margin: 1.8rem auto 1rem; display: block; }
+.casal { width: 110px; margin: 1.8rem auto 1rem; display: block; }
+
+.predio { display: block; width: min(100%, 340px); margin: .2rem auto 1.2rem; }
 
 .traco {
   width: 90px;
