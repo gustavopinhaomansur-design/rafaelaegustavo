@@ -19,14 +19,14 @@ const CONFIG = {
   // Quando decidir, troque o texto e mude "aConfirmar" para false.
   // ------------------------------------------------------------------
   traje: {
-    texto: "Social",
-    detalhe: "Gravata opcional.",
+    texto: "Social completo",
+    detalhe: "",
     aConfirmar: false,
   },
   rsvp: {
-    prazo: "15 de abril de 2027",
+    prazo: "15 de março de 2027",
     link: "", // cole aqui o link de um formulário (ex.: Google Forms) ou de um WhatsApp (https://wa.me/5511999999999)
-    aConfirmar: true,
+    aConfirmar: false,
   },
 
   // ------------------------------------------------------------------
